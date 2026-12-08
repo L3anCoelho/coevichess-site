@@ -1,0 +1,1 @@
+import{n as s,w as a,o as n}from"./index-B1-GLQQn.js";const o="xi:saved-game:v1",t={load(){const e=n(o);return e&&e.version===1&&typeof e.pgn=="string"?e:null},save(e){a(o,{...e,version:1,savedAt:new Date().toISOString()})},clear(){s(o)}};export{t as g};

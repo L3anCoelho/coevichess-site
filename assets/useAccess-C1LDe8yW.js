@@ -1,0 +1,1 @@
+import{b as t}from"./vendor-react-CuWnxPuN.js";import{e as o,p as r}from"./index-B1-GLQQn.js";function n(){const{subject:s}=o(),c=t.useCallback(e=>r(s,e),[s]);return{subject:s,check:c}}export{n as u};
